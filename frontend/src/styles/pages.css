@@ -26,20 +26,20 @@
   width: min(760px, 92vw);
   aspect-ratio: 1;
   border-radius: 46% 54% 58% 42% / 52% 40% 60% 48%;
-  background: radial-gradient(circle at 34% 30%, rgba(149, 186, 235, 0.6), rgba(149, 186, 235, 0.12) 62%, transparent 72%);
+  background: radial-gradient(circle at 34% 30%, rgba(214, 233, 237, 0.6), rgba(214, 233, 237, 0.12) 62%, transparent 72%);
   filter: blur(2px);
   will-change: transform;
 }
 
 .hero__sun {
   position: absolute;
-  top: 14%;
-  right: 14%;
-  width: clamp(120px, 18vw, 210px);
+  top: 10%;
+  right: 6%;
+  width: clamp(100px, 16vw, 190px);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 30%, #d33a24, var(--wine) 58%, #6d0200 100%);
-  box-shadow: 0 30px 80px -30px rgba(147, 4, 0, 0.55);
+  background: radial-gradient(circle at 32% 30%, #8a6b61, var(--wine) 58%, #3f2c28 100%);
+  box-shadow: 0 30px 80px -30px rgba(104, 79, 72, 0.55);
   opacity: 0.92;
   will-change: transform;
 }
@@ -50,7 +50,7 @@
   right: 8%;
   width: clamp(220px, 34vw, 420px);
   aspect-ratio: 1;
-  border: 1px solid rgba(147, 4, 0, 0.18);
+  border: 1px solid rgba(104, 79, 72, 0.18);
   border-radius: 50%;
   will-change: transform;
 }
@@ -59,7 +59,7 @@
   content: '';
   position: absolute;
   inset: 14%;
-  border: 1px dashed rgba(147, 4, 0, 0.16);
+  border: 1px dashed rgba(104, 79, 72, 0.16);
   border-radius: 50%;
 }
 
@@ -286,7 +286,7 @@
   padding: 26px;
   border-radius: var(--r-xl);
   background:
-    radial-gradient(120% 140% at 100% 0%, rgba(149, 186, 235, 0.34), transparent 55%),
+    radial-gradient(120% 140% at 100% 0%, rgba(214, 233, 237, 0.34), transparent 55%),
     linear-gradient(145deg, #fffdf8, var(--milk-deep));
   border: 1px solid var(--line);
   overflow: hidden;
@@ -330,7 +330,7 @@
   position: absolute;
   inset: 0;
   z-index: 7;
-  background: rgba(255, 247, 230, 0.001);
+  background: rgba(249, 231, 199, 0.001);
 }
 
 .rnd-card--0 {
@@ -542,7 +542,7 @@
   transform: rotate(-45deg);
   background: var(--wine);
   border: 2px solid var(--surface);
-  box-shadow: 0 4px 10px -2px rgba(36, 29, 26, 0.4);
+  box-shadow: 0 4px 10px -2px rgba(58, 47, 43, 0.4);
   color: var(--milk);
   font-size: 11px;
   font-weight: 700;
@@ -623,7 +623,7 @@
   gap: 6px;
   height: 100%;
   padding: 18px;
-  background: linear-gradient(to top, rgba(36, 29, 26, 0.82), rgba(36, 29, 26, 0.28) 55%, transparent);
+  background: linear-gradient(to top, rgba(58, 47, 43, 0.82), rgba(58, 47, 43, 0.28) 55%, transparent);
   color: var(--milk);
 }
 
@@ -656,7 +656,7 @@
   padding: 26px;
   border-radius: var(--r-xl);
   background:
-    radial-gradient(90% 120% at 0% 0%, rgba(147, 4, 0, 0.1), transparent 52%),
+    radial-gradient(90% 120% at 0% 0%, rgba(104, 79, 72, 0.1), transparent 52%),
     var(--surface);
   border: 1px solid var(--line);
 }
@@ -702,14 +702,19 @@
   color: var(--milk);
 }
 
-.social-btn__icon--tg {
-  background: var(--heavenly-600);
+.social-btn__icon--vk {
+  background: #0077ff;
   color: #fff;
 }
 
-.social-btn__icon--yt {
-  background: var(--ink);
-  color: var(--milk);
+.social-btn__icon--tiktok {
+  background: #111111;
+  color: #fff;
+}
+
+.social-btn__icon--rutube {
+  background: #161616;
+  color: #fff;
 }
 
 @media (min-width: 900px) {
@@ -746,7 +751,7 @@
   gap: 10px;
   padding: 12px 0;
   margin-bottom: 10px;
-  background: rgba(255, 247, 230, 0.92);
+  background: rgba(249, 231, 199, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid transparent;
 }
@@ -901,7 +906,7 @@
 }
 
 .active-filters__tag button:hover {
-  background: rgba(61, 110, 168, 0.14);
+  background: rgba(78, 114, 121, 0.14);
 }
 
 .results-count {
@@ -1067,8 +1072,8 @@
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(to bottom, rgba(36, 29, 26, 0.34) 0%, transparent 34%),
-    linear-gradient(to top, rgba(255, 247, 230, 0.92) 0%, transparent 46%);
+    linear-gradient(to bottom, rgba(58, 47, 43, 0.34) 0%, transparent 34%),
+    linear-gradient(to top, rgba(249, 231, 199, 0.92) 0%, transparent 46%);
 }
 
 .place-hero__nav {
@@ -1107,7 +1112,7 @@
 .place-hero__title {
   margin-top: 10px;
   font-size: clamp(26px, 4.6vw, 44px);
-  text-shadow: 0 2px 24px rgba(255, 247, 230, 0.6);
+  text-shadow: 0 2px 24px rgba(249, 231, 199, 0.6);
 }
 
 .place-layout {
@@ -1240,7 +1245,7 @@
   gap: 10px;
   padding: 18px;
   border-radius: var(--r-lg);
-  background: linear-gradient(150deg, var(--wine), #6d0200);
+  background: linear-gradient(150deg, var(--wine), #3f2c28);
   color: var(--milk);
   box-shadow: var(--shadow-md);
 }
@@ -1262,11 +1267,11 @@
 
 .checkin-box .btn--ghost {
   color: var(--milk);
-  border-color: rgba(255, 247, 230, 0.4);
+  border-color: rgba(249, 231, 199, 0.4);
 }
 
 .checkin-box .btn--ghost:hover {
-  background: rgba(255, 247, 230, 0.12);
+  background: rgba(249, 231, 199, 0.12);
 }
 
 .checkin-box .btn--milk {
@@ -1385,7 +1390,7 @@
   height: 34px;
   border-radius: 50%;
   background: var(--heavenly);
-  color: #14324f;
+  color: #2f3f42;
   font-size: 13px;
   font-weight: 700;
   flex: none;
@@ -1451,7 +1456,7 @@
   display: inline-flex;
   padding: 4px;
   border-radius: var(--r-pill);
-  background: rgba(36, 29, 26, 0.06);
+  background: rgba(58, 47, 43, 0.06);
   gap: 2px;
 }
 
@@ -1628,8 +1633,8 @@
 }
 
 .challenge-card--done {
-  background: linear-gradient(160deg, #fffaf0, #f4fbf5);
-  border-color: rgba(47, 125, 91, 0.28);
+  background: linear-gradient(160deg, #fffaf0, #f3f8f4);
+  border-color: rgba(79, 122, 94, 0.28);
 }
 
 .challenge-card__head {
@@ -1650,7 +1655,7 @@
 }
 
 .challenge-card--done .challenge-card__badge {
-  background: rgba(47, 125, 91, 0.12);
+  background: rgba(79, 122, 94, 0.12);
   color: var(--success);
 }
 
@@ -1718,8 +1723,8 @@
 }
 
 .challenge-place--checked {
-  border-color: rgba(47, 125, 91, 0.3);
-  background: rgba(47, 125, 91, 0.06);
+  border-color: rgba(79, 122, 94, 0.3);
+  background: rgba(79, 122, 94, 0.06);
 }
 
 .challenge-place__name {
@@ -1750,7 +1755,7 @@
   padding: 12px 14px;
   border-radius: var(--r-md);
   background: var(--wine-tint);
-  border: 1px dashed rgba(147, 4, 0, 0.28);
+  border: 1px dashed rgba(104, 79, 72, 0.28);
 }
 
 .reward__icon {
@@ -1779,7 +1784,7 @@
   padding: 6px 10px;
   border-radius: 8px;
   background: var(--surface);
-  border: 1px solid rgba(147, 4, 0, 0.24);
+  border: 1px solid rgba(104, 79, 72, 0.24);
   font-family: ui-monospace, 'SF Mono', Menlo, monospace;
   font-size: 12px;
   font-weight: 700;
@@ -1797,7 +1802,7 @@
   padding: 24px;
   border-radius: var(--r-xl);
   background:
-    radial-gradient(120% 140% at 100% 0%, rgba(149, 186, 235, 0.28), transparent 56%),
+    radial-gradient(120% 140% at 100% 0%, rgba(214, 233, 237, 0.28), transparent 56%),
     var(--surface);
   border: 1px solid var(--line);
 }
@@ -1808,7 +1813,7 @@
   width: 62px;
   height: 62px;
   border-radius: 50%;
-  background: linear-gradient(140deg, var(--wine), #b3301f);
+  background: linear-gradient(140deg, var(--wine), #8a6b61);
   color: var(--milk);
   font-family: var(--font-display);
   font-size: 22px;
@@ -1887,7 +1892,7 @@
 .achievement--on {
   opacity: 1;
   filter: none;
-  border-color: rgba(147, 4, 0, 0.24);
+  border-color: rgba(104, 79, 72, 0.24);
   background: var(--wine-tint);
 }
 
@@ -2005,7 +2010,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(255, 247, 230, 0.95), rgba(255, 247, 230, 0.5) 55%, rgba(36, 29, 26, 0.22));
+  background: linear-gradient(to top, rgba(249, 231, 199, 0.95), rgba(249, 231, 199, 0.5) 55%, rgba(58, 47, 43, 0.22));
 }
 
 .collection-hero__inner {
@@ -2053,7 +2058,7 @@
 .sheet__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(36, 29, 26, 0.42);
+  background: rgba(58, 47, 43, 0.42);
   backdrop-filter: blur(3px);
   animation: fade-in 0.2s ease;
 }
@@ -2260,8 +2265,8 @@
   padding: 26px;
   border-radius: var(--r-xl);
   background:
-    radial-gradient(90% 160% at 100% 0%, rgba(149, 186, 235, 0.28), transparent 60%),
-    linear-gradient(135deg, var(--wine), #6d0200);
+    radial-gradient(90% 160% at 100% 0%, rgba(214, 233, 237, 0.28), transparent 60%),
+    linear-gradient(135deg, var(--wine), #3f2c28);
   color: var(--milk);
   box-shadow: var(--shadow-md);
 }
@@ -2278,7 +2283,7 @@
   max-width: 56ch;
   font-size: 14px;
   line-height: 1.5;
-  color: rgba(255, 247, 230, 0.82);
+  color: rgba(249, 231, 199, 0.82);
 }
 
 /* ---------- Сетка подборок ---------- */
@@ -2417,5 +2422,28 @@
 
   .profile-head__sub {
     font-size: 12.5px;
+  }
+}
+
+
+/* Мобильный hero: три цифры в одну строку и солнце не задевает заголовок */
+@media (max-width: 520px) {
+  .hero__stats {
+    gap: 14px;
+  }
+
+  .hero__stat b {
+    font-size: 22px;
+  }
+
+  .hero__stat span {
+    font-size: 11px;
+    line-height: 1.25;
+  }
+
+  .hero__sun {
+    top: 8%;
+    right: -2%;
+    opacity: 0.8;
   }
 }

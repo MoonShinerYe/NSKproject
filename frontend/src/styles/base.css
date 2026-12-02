@@ -1,37 +1,37 @@
 /* ============================================================
    Вокруг НСК — дизайн-система
-   Палитра: WINE #930400 · MILK #fff7e6 · HEAVENLY #95baeb
+   Палитра: WINE #684f48 · MILK #f9e7c7 · HEAVENLY #d6e9ed
    ============================================================ */
 
 :root {
   /* Брендовые цвета */
-  --wine: #930400;
-  --wine-600: #7a0300;
-  --wine-700: #5c0200;
-  --wine-soft: #f2d6d2;
-  --wine-tint: #fdf0ee;
-  --milk: #fff7e6;
-  --milk-deep: #f8ecd3;
+  --wine: #684f48;
+  --wine-600: #563f39;
+  --wine-700: #43302b;
+  --wine-soft: #e3d5cf;
+  --wine-tint: #f7efeb;
+  --milk: #f9e7c7;
+  --milk-deep: #f3dfb9;
   --surface: #fffdf8;
-  --surface-2: #fffaf0;
-  --heavenly: #95baeb;
-  --heavenly-600: #6f9bdb;
-  --heavenly-700: #3d6ea8;
-  --heavenly-soft: #e6effc;
-  --heavenly-tint: #f2f7fe;
+  --surface-2: #fdf7ea;
+  --heavenly: #d6e9ed;
+  --heavenly-600: #a9cbd2;
+  --heavenly-700: #4e7279;
+  --heavenly-soft: #eaf4f6;
+  --heavenly-tint: #f5fafb;
 
   /* Нейтральные */
-  --ink: #241d1a;
-  --ink-2: #4c403a;
-  --ink-3: #7d6f66;
-  --ink-4: #a2958c;
-  --line: rgba(36, 29, 26, 0.1);
-  --line-strong: rgba(36, 29, 26, 0.18);
+  --ink: #3a2f2b;
+  --ink-2: #574842;
+  --ink-3: #83736c;
+  --ink-4: #b3a49c;
+  --line: rgba(58, 47, 43, 0.1);
+  --line-strong: rgba(58, 47, 43, 0.18);
 
   /* Служебные */
-  --gold: #b9791f;
-  --success: #2f7d5b;
-  --danger: #b3261e;
+  --gold: #bf8a3d;
+  --success: #4f7a5e;
+  --danger: #a34436;
 
   /* Геометрия */
   --r-xs: 10px;
@@ -45,10 +45,10 @@
   --tabbar-h: 66px;
 
   /* Тени */
-  --shadow-xs: 0 1px 2px rgba(60, 34, 18, 0.06);
-  --shadow-sm: 0 4px 14px -6px rgba(74, 40, 20, 0.16);
-  --shadow-md: 0 16px 36px -18px rgba(74, 40, 20, 0.28);
-  --shadow-lg: 0 32px 70px -34px rgba(74, 40, 20, 0.42);
+  --shadow-xs: 0 1px 2px rgba(60, 45, 38, 0.06);
+  --shadow-sm: 0 4px 14px -6px rgba(72, 52, 41, 0.16);
+  --shadow-md: 0 16px 36px -18px rgba(72, 52, 41, 0.28);
+  --shadow-lg: 0 32px 70px -34px rgba(72, 52, 41, 0.42);
 
   /* Шрифты */
   --font-display: 'Unbounded', 'Golos Text', system-ui, sans-serif;
@@ -77,9 +77,9 @@ body {
   color: var(--ink);
   background-color: var(--milk);
   background-image:
-    radial-gradient(1200px 600px at 12% -10%, rgba(149, 186, 235, 0.28), transparent 60%),
-    radial-gradient(900px 500px at 92% 4%, rgba(147, 4, 0, 0.07), transparent 55%),
-    radial-gradient(900px 700px at 50% 110%, rgba(149, 186, 235, 0.16), transparent 60%);
+    radial-gradient(1200px 600px at 12% -10%, rgba(214, 233, 237, 0.28), transparent 60%),
+    radial-gradient(900px 500px at 92% 4%, rgba(104, 79, 72, 0.07), transparent 55%),
+    radial-gradient(900px 700px at 50% 110%, rgba(214, 233, 237, 0.16), transparent 60%);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -283,7 +283,7 @@ ol {
 .btn--wine {
   background: var(--wine);
   color: var(--milk);
-  box-shadow: 0 12px 26px -14px rgba(147, 4, 0, 0.9);
+  box-shadow: 0 12px 26px -14px rgba(104, 79, 72, 0.9);
 }
 
 .btn--wine:hover {
@@ -303,7 +303,7 @@ ol {
 
 .btn--heavenly {
   background: var(--heavenly);
-  color: #14324f;
+  color: #2f3f42;
 }
 
 .btn--heavenly:hover {
@@ -358,7 +358,7 @@ ol {
 
 .icon-btn--active {
   color: var(--wine);
-  border-color: rgba(147, 4, 0, 0.4);
+  border-color: rgba(104, 79, 72, 0.4);
   background: var(--wine-tint);
 }
 
@@ -439,6 +439,7 @@ ol {
 
 .badge {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 5px;
   height: 26px;
@@ -458,12 +459,12 @@ ol {
 }
 
 .badge--ink {
-  background: rgba(36, 29, 26, 0.07);
+  background: rgba(58, 47, 43, 0.07);
   color: var(--ink-2);
 }
 
 .badge--success {
-  background: rgba(47, 125, 91, 0.12);
+  background: rgba(79, 122, 94, 0.12);
   color: var(--success);
 }
 
@@ -519,7 +520,7 @@ ol {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(to top, rgba(36, 29, 26, 0.22), transparent 42%);
+  background: linear-gradient(to top, rgba(58, 47, 43, 0.22), transparent 42%);
 }
 
 .cover__glyph {
@@ -530,7 +531,7 @@ ol {
   font-size: clamp(44px, 9vw, 78px);
   font-weight: 700;
   line-height: 1;
-  color: rgba(36, 29, 26, 0.72);
+  color: rgba(58, 47, 43, 0.72);
   mix-blend-mode: multiply;
   letter-spacing: -0.04em;
 }
@@ -605,7 +606,7 @@ ol {
 .textarea:focus {
   outline: none;
   border-color: var(--wine);
-  box-shadow: 0 0 0 4px rgba(147, 4, 0, 0.1);
+  box-shadow: 0 0 0 4px rgba(104, 79, 72, 0.1);
 }
 
 .input::placeholder,
@@ -705,14 +706,14 @@ ol {
 .progress {
   height: 10px;
   border-radius: var(--r-pill);
-  background: rgba(147, 4, 0, 0.1);
+  background: rgba(104, 79, 72, 0.1);
   overflow: hidden;
 }
 
 .progress__bar {
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--wine), #c02a1f);
+  background: linear-gradient(90deg, var(--wine), #a98b7f);
   transition: width 0.5s var(--ease);
 }
 
@@ -722,7 +723,7 @@ ol {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 247, 230, 0.82);
+  background: rgba(253, 248, 239, 0.84);
   border-bottom: 1px solid transparent;
   backdrop-filter: blur(16px) saturate(1.2);
   transition:
@@ -732,7 +733,7 @@ ol {
 
 .header--scrolled {
   border-bottom-color: var(--line);
-  box-shadow: 0 6px 24px -20px rgba(36, 29, 26, 0.5);
+  box-shadow: 0 6px 24px -20px rgba(58, 47, 43, 0.5);
 }
 
 .header__inner {
@@ -763,7 +764,7 @@ ol {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: -0.03em;
-  box-shadow: 0 8px 18px -10px rgba(147, 4, 0, 0.9);
+  box-shadow: 0 8px 18px -10px rgba(104, 79, 72, 0.9);
 }
 
 .logo__text {

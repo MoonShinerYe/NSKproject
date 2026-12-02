@@ -52,13 +52,20 @@ export function MapView({
       doubleClickZoom: interactive,
       boxZoom: false,
       keyboard: interactive,
-      attributionControl: true,
+      attributionControl: false,
     })
 
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
-      attribution: '© OpenStreetMap',
     }).addTo(map)
+
+    // Своя атрибуция без встроенного флага Leaflet: только текст и ссылки.
+    L.control
+      .attribution({ prefix: false, position: 'bottomright' })
+      .addAttribution(
+        '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://leafletjs.com">Leaflet</a>',
+      )
+      .addTo(map)
 
     layerRef.current = L.layerGroup().addTo(map)
     mapRef.current = map
@@ -109,7 +116,7 @@ export function MapView({
     if (route && route.length > 1) {
       L.polyline(
         route.map((p) => [p.lat, p.lng] as [number, number]),
-        { color: '#930400', weight: 3, dashArray: '8 7', opacity: 0.8 },
+        { color: '#684f48', weight: 3, dashArray: '8 7', opacity: 0.8 },
       ).addTo(layer)
     }
 
@@ -118,7 +125,7 @@ export function MapView({
         radius: 7,
         color: '#fffdf8',
         weight: 3,
-        fillColor: '#3d6ea8',
+        fillColor: '#4e7279',
         fillOpacity: 1,
       })
         .bindTooltip('Вы здесь', { direction: 'top' })

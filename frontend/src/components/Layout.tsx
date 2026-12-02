@@ -13,6 +13,9 @@ const NAV = [
   { to: '/profil', label: 'Профиль' },
 ]
 
+// В шапке «Профиль» уже есть отдельной кнопкой — не дублируем пункт меню.
+const HEADER_NAV = NAV.filter((item) => item.to !== '/profil')
+
 function Header() {
   const [scrolled, setScrolled] = useState(false)
   const { favorites } = useStore()
@@ -36,7 +39,7 @@ function Header() {
         </Link>
 
         <nav className="nav" aria-label="Основная навигация">
-          {NAV.map((item) => (
+          {HEADER_NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
@@ -126,15 +129,10 @@ function Footer() {
             </div>
           </div>
           <div>
-            <p className="footer__title">Партнёры</p>
-            <div className="footer__links">
-              {SITE.partners.map((partner) => (
-                <span key={partner}>{partner}</span>
-              ))}
-            </div>
-            <p className="footer__text" style={{ marginTop: 10 }}>
-              Хотите разместить место или приз? Напишите нам:{' '}
-              <a href="mailto:hello@vokrug-nsk.ru">hello@vokrug-nsk.ru</a>
+            <p className="footer__title">Хотите такой сайт?</p>
+            <p className="footer__text">
+              Напишите нам на почту:{' '}
+              <a href="mailto:moonsh1ner@icloud.com">moonsh1ner@icloud.com</a>
             </p>
           </div>
         </div>

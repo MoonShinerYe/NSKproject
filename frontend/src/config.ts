@@ -4,12 +4,16 @@ export const SITE = {
   city: 'Новосибирск',
   /** Радиус подтверждения присутствия на месте, метры. */
   checkinRadius: 200,
-  /** Сколько людей/мест показывать в статистике. */
   socials: [
-    { id: 'tg', label: 'Telegram', href: 'https://t.me/', icon: 'telegram' as const },
-    { id: 'vk', label: 'ВКонтакте', href: 'https://vk.com/', icon: 'vk' as const },
-    { id: 'ig', label: 'Instagram', href: 'https://www.instagram.com/', icon: 'moon' as const },
-    { id: 'yt', label: 'YouTube', href: 'https://youtube.com/', icon: 'youtube' as const },
+    { id: 'tiktok', label: 'TikTok', href: 'https://www.tiktok.com/@nsk.inside', icon: 'tiktok' as const },
+    { id: 'vk', label: 'ВКонтакте', href: 'https://vk.ru/club242205162', icon: 'vk' as const },
+    { id: 'rutube', label: 'Rutube', href: 'https://rutube.ru/channel/82967969/', icon: 'rutube' as const },
+    {
+      id: 'tiktok2',
+      label: 'TikTok · nskvibesonly',
+      href: 'https://www.tiktok.com/@nskvibesonly',
+      icon: 'tiktok' as const,
+    },
   ],
   partners: ['Отели-партнёры', 'Музеи НСК', 'Кофейни города'],
 } as const

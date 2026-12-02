@@ -43,8 +43,8 @@
       "bestTime": "Будни днём — почти пусто",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -61,7 +61,8 @@
           "text": "Взяли билет на будний день, народу почти нет. Отдельное спасибо смотрителям.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/art-museum.jpg"
     },
     {
       "id": "museum-nature",
@@ -104,8 +105,8 @@
       "bestTime": "Утро буднего дня",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -129,7 +130,8 @@
           "text": "Здание само по себе стоит внимания, а экспозиция — приятный бонус.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/museum-nature.jpg"
     },
     {
       "id": "city-estate",
@@ -172,8 +174,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -232,8 +234,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -257,7 +259,8 @@
           "text": "Интересно даже тем, кто не фанат музеев: экспозиция собрана с любовью.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/museum-communication.jpg"
     },
     {
       "id": "museum-olympic",
@@ -299,8 +302,8 @@
       "bestTime": "Перед вечерним матчем",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -360,8 +363,8 @@
       "bestTime": "Утро буднего дня",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -429,8 +432,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -447,7 +450,8 @@
           "text": "Взяли фильтр и выпечку — всё свежее, без лишнего пафоса.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/coffee-academy.jpg"
     },
     {
       "id": "skuratov",
@@ -491,8 +495,8 @@
       "bestTime": "Утро или поздний вечер",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -516,7 +520,8 @@
           "text": "Цены средние по центру, но качество оправдывает.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/skuratov.jpg"
     },
     {
       "id": "barbara-bus",
@@ -559,8 +564,8 @@
       "bestTime": "Вечер до 21:00",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -577,7 +582,8 @@
           "text": "Свет приглушённый, так что для свидания — то, что нужно.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/barbara-bus.jpg"
     },
     {
       "id": "utepils",
@@ -620,8 +626,8 @@
       "bestTime": "Вечер вторника–четверга",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -687,8 +693,8 @@
       "bestTime": "Вечер среды",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -747,8 +753,8 @@
       "bestTime": "Вечер буднего дня",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -815,8 +821,8 @@
       "bestTime": "Будний вечер",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -833,7 +839,8 @@
           "text": "Брали места в амфитеатре — видно и слышно отлично.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/novat.jpg"
     },
     {
       "id": "krasny-fakel",
@@ -876,8 +883,8 @@
       "bestTime": "Будний вечер",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -901,14 +908,15 @@
           "text": "Для первого знакомства с театром — отличный выбор.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/krasny-fakel.jpg"
     },
     {
       "id": "sibirskie-snaypery",
-      "name": "«Сибирские снайперы» — Сибирь-Арена",
+      "name": "«Сибирские снайперы»",
       "shortName": "«Сибирские снайперы»",
       "category": "sport",
-      "type": "хоккейный клуб",
+      "type": "хоккейный клуб МХЛ",
       "themes": [
         "история"
       ],
@@ -921,30 +929,30 @@
         "с детьми",
         "пара"
       ],
-      "budget": "over1500",
-      "priceText": "1500–4000 ₽",
+      "budget": "upto500",
+      "priceText": "до 150 ₽",
       "duration": "1to3h",
       "durationText": "2–3 часа",
       "timeOfDay": [
         "вечер"
       ],
       "transport": "both",
-      "address": "Немировича-Данченко, 160",
-      "lat": 54.9942,
-      "lng": 82.9275,
+      "address": "Локомотив-Арена, ул. Ипподромская, 18",
+      "lat": 55.0357473,
+      "lng": 82.9462694,
       "hours": "по матчам",
       "rating": 4.8,
       "reviewsCount": 1800,
       "uniqueness": 7,
       "popularity": 78,
-      "short": "Домашние матчи хоккейного клуба на новой «Сибирь-Арене».",
-      "description": "«Сибирские снайперы» — это КХЛ, полные трибуны и атмосфера большого спорта. Арена новая, с хорошим обзором и удобной логистикой. Даже если не следите за хоккеем, матч затягивает.",
-      "tips": "Берите места на верхних ярусах у центра: видно всю площадку. На арену лучше приезжать за час до матча.",
+      "short": "Молодёжная команда «Сибири» в МХЛ: самые доступные хоккейные билеты в городе.",
+      "description": "«Сибирские снайперы» — молодёжный состав «Сибири», который играет в Чемпионате МХЛ на «Локомотив-Арене». Матчи проходят в вечернее время, билеты стоят до 150 ₽, а атмосфера заметно свободнее, чем на КХЛ: можно сесть ближе к площадке и рассмотреть игру в деталях.",
+      "tips": "Билеты до 150 ₽ продаются на матчи МХЛ — проверяйте афишу и приходите к разминке. Вход на молодёжку обычно спокойнее, чем на взрослую «Сибирь».",
       "bestTime": "Вечер матча",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -961,7 +969,8 @@
           "text": "Организация нормальная, но очереди на входе длинные.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/sibirskie-snaypery.jpg"
     },
     {
       "id": "lokomotiv",
@@ -988,22 +997,22 @@
         "вечер"
       ],
       "transport": "both",
-      "address": "Сибирь-Арена, Немировича-Данченко, 160",
-      "lat": 54.9942,
-      "lng": 82.9275,
+      "address": "Локомотив-Арена, ул. Ипподромская, 18",
+      "lat": 55.0357473,
+      "lng": 82.9462694,
       "hours": "по матчам",
       "rating": 4.7,
       "reviewsCount": 760,
       "uniqueness": 6,
       "popularity": 55,
-      "short": "Волейбольные матчи «Локомотива» на «Сибирь-Арене».",
-      "description": "Новосибирский «Локомотив» — один из сильнейших волейбольных клубов страны. Матчи проходят на «Сибирь-Арене», билеты дешевле хоккейных, а борьба не менее зрелищная. Хороший вариант для семейного вечера.",
-      "tips": "Смотрите афишу на сайте клуба: игры часто переносят. В будни билеты дешевле.",
+      "short": "Домашние матчи волейбольного «Локомотива» в региональном центре волейбола.",
+      "description": "Волейбольный «Локомотив» принимает соперников в региональном центре «Локомотив-Арена» на Ипподромской, 18. Арена вмещает около 5000 зрителей, поэтому билеты лучше брать заранее — на топовые матчи зал собирается полностью.",
+      "tips": "Приходите за 40 минут: на входе досмотр и очередь. Верхние ряды дают лучший обзор тактики игры.",
       "bestTime": "Вечер матча",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1027,7 +1036,8 @@
           "text": "С детьми понравилось: перерывы, музыка, всё организовано.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/lokomotiv.jpg"
     },
     {
       "id": "zoo",
@@ -1070,8 +1080,8 @@
       "bestTime": "Утро в будний день",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1088,7 +1098,8 @@
           "text": "Много тени, есть где перекусить.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/zoo.jpg"
     },
     {
       "id": "mikhailovskaya",
@@ -1134,8 +1145,8 @@
       "bestTime": "Закат",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -1159,7 +1170,8 @@
           "text": "Хорошо гулять в будни: тихо, много зелени.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/mikhailovskaya.jpg"
     },
     {
       "id": "botanic-garden",
@@ -1202,8 +1214,8 @@
       "bestTime": "Поздняя весна или ранняя осень",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1220,7 +1232,8 @@
           "text": "Гуляли несколько часов, ноги устали, а голова отдохнула.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/botanic-garden.jpg"
     },
     {
       "id": "akademgorodok",
@@ -1265,8 +1278,8 @@
       "bestTime": "Будний день",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1290,7 +1303,8 @@
           "text": "Тропы есть, но обувь лучше не скользкую.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/akademgorodok.jpg"
     },
     {
       "id": "metromost",
@@ -1335,8 +1349,8 @@
       "bestTime": "Закат или ранние сумерки",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -1353,7 +1367,8 @@
           "text": "Смотровая небольшая, зато панорама того стоит.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/metromost.jpg"
     },
     {
       "id": "planetarium",
@@ -1396,8 +1411,8 @@
       "bestTime": "Вечер буднего дня",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1421,7 +1436,8 @@
           "text": "Интересно даже тем, кто не фанат музеев: экспозиция собрана с любовью.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/planetarium.jpg"
     },
     {
       "id": "zaeltsovsky-park",
@@ -1466,8 +1482,8 @@
       "bestTime": "Утро выходного дня",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1484,7 +1500,8 @@
           "text": "Удобно, что можно зайти по пути и просто выдохнуть.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/zaeltsovsky-park.jpg"
     },
     {
       "id": "pervomaysky-skver",
@@ -1527,8 +1544,8 @@
       "bestTime": "Раннее утро или закат",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -1595,8 +1612,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1613,7 +1630,8 @@
           "text": "Взяли билет на будний день, народу почти нет. Отдельное спасибо смотрителям.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/local-lore-museum.jpg"
     },
     {
       "id": "crazy-cookies",
@@ -1656,8 +1674,8 @@
       "bestTime": "После обеда в будни",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1723,8 +1741,8 @@
       "bestTime": "Обед в будни",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -1747,8 +1765,8 @@
       "id": "wedrink",
       "name": "WeDrink",
       "shortName": "WeDrink",
-      "category": "bar",
-      "type": "бар",
+      "category": "cafe",
+      "type": "баблти",
       "themes": [
         "еда"
       ],
@@ -1760,10 +1778,10 @@
         "с друзьями",
         "пара"
       ],
-      "budget": "500to1500",
-      "priceText": "800–1400 ₽",
-      "duration": "1to3h",
-      "durationText": "2–3 часа",
+      "budget": "upto500",
+      "priceText": "300–600 ₽",
+      "duration": "upto1h",
+      "durationText": "30–60 минут",
       "timeOfDay": [
         "вечер",
         "ночь"
@@ -1775,16 +1793,16 @@
       "hours": "ежедневно 18:00–02:00",
       "rating": 4.6,
       "reviewsCount": 420,
-      "uniqueness": 7,
+      "uniqueness": 6,
       "popularity": 54,
-      "short": "Бар с коктейлями и громкой музыкой на Карла Маркса.",
-      "description": "WeDrink — про вечер без планов: коктейли, музыка и много людей. Бармены работают быстро, есть классика и авторские позиции. Хорошо заходить компанией, но для тихого разговора место не самое подходящее.",
-      "tips": "Приходите до 21:00, чтобы занять места. Коктейли крепкие — лучше взять воду.",
+      "short": "Баблти на Карла Маркса: tapioca, фруктовые чаи и быстрый перекус.",
+      "description": "WeDrink — небольшая точка с баблти на проспекте Карла Маркса. Здесь делают классические milk tea, фруктовые чаи с тапиокой и сезонные вкусы. Формат «взял и пошёл»: удобно по пути к метро или на прогулку по левому берегу.",
+      "tips": "Берите стакан 0,5 л — большой объём выгоднее, а лёд можно попросить отдельно.",
       "bestTime": "Вечер пятницы",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1814,8 +1832,8 @@
       "id": "haru",
       "name": "Haru",
       "shortName": "Haru",
-      "category": "food",
-      "type": "ресторан",
+      "category": "cafe",
+      "type": "баблтишная",
       "themes": [
         "еда"
       ],
@@ -1827,10 +1845,10 @@
         "пара",
         "с друзьями"
       ],
-      "budget": "over1500",
-      "priceText": "1800–3000 ₽",
-      "duration": "1to3h",
-      "durationText": "2–3 часа",
+      "budget": "upto500",
+      "priceText": "300–600 ₽",
+      "duration": "upto1h",
+      "durationText": "30–60 минут",
       "timeOfDay": [
         "день",
         "вечер"
@@ -1842,16 +1860,16 @@
       "hours": "ежедневно 12:00–23:00",
       "rating": 4.7,
       "reviewsCount": 690,
-      "uniqueness": 7,
+      "uniqueness": 6,
       "popularity": 57,
-      "short": "Азиатский ресторан с интерьером и большим меню.",
-      "description": "Haru в ТЦ «Амстердам» — место для неспешного ужина с суши, роллами и азиатскими блюдами. Интерьер тёмный и немного клубный, порции аккуратные. Подходит для свидания или встречи с друзьями.",
-      "tips": "Бронируйте столик на вечер заранее. В обед есть более доступные сеты.",
+      "short": "Баблтишная в ТЦ «Амстердам»: чайные коктейли с тапиокой и азиатские десерты.",
+      "description": "Haru — точка с баблти в ТЦ «Амстердам»: классические чайные коктейли с тапиокой, фруктовые вариации и десерты. Возьмите стакан с собой или посидите у окна — место рассчитано на короткую паузу, а не на долгий ужин.",
+      "tips": "Просите меньше сахара, если не любите приторное: уровень сладости здесь регулируют.",
       "bestTime": "Вечер буднего дня",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -1912,8 +1930,8 @@
       "bestTime": "Закат в ясный день",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -1937,7 +1955,8 @@
           "text": "Вид открывается шире, чем ожидаешь, особенно к вечеру.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/nsu-cupola.jpg"
     },
     {
       "id": "marks-tower",
@@ -1981,8 +2000,8 @@
       "bestTime": "Закат",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2042,8 +2061,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2067,7 +2086,8 @@
           "text": "Не экскурсия «пощекотать нервы», а разговор о культуре памяти. Дорога занимает время.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/funeral-museum.jpg"
     },
     {
       "id": "zaeltsovsky-cemetery",
@@ -2110,8 +2130,8 @@
       "bestTime": "Утро выходного дня",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -2173,8 +2193,8 @@
       "bestTime": "День буднего дня",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2239,8 +2259,8 @@
       "bestTime": "День буднего дня",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2301,8 +2321,8 @@
       "bestTime": "Вечер открытия",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -2370,8 +2390,8 @@
       "bestTime": "Вечер события",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2388,7 +2408,8 @@
           "text": "Понравилась архитектура и детали, можно рассматривать долго.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/loft-podzemka.jpg"
     },
     {
       "id": "open-air-museum",
@@ -2432,8 +2453,8 @@
       "bestTime": "Летний день",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2493,8 +2514,8 @@
       "bestTime": "Утро в ясный день",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -2556,8 +2577,8 @@
       "bestTime": "Закат",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2625,8 +2646,8 @@
       "bestTime": "Утро",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2643,7 +2664,8 @@
           "text": "Ухожено, есть таблички с пояснениями.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/chapel.jpg"
     },
     {
       "id": "opera-square",
@@ -2689,8 +2711,8 @@
       "bestTime": "Вечер",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -2714,7 +2736,8 @@
           "text": "Хорошо гулять в будни: тихо, много зелени.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/opera-square.jpg"
     },
     {
       "id": "dom-lenina",
@@ -2758,8 +2781,8 @@
       "bestTime": "Вечер концерта",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2817,8 +2840,8 @@
       "bestTime": "Будни днём",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2883,8 +2906,8 @@
       "bestTime": "Будни днём или вечером",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -2901,7 +2924,8 @@
           "text": "Внутри прохладно летом и уютно зимой.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/red-prospekt-walk.jpg"
     },
     {
       "id": "circus",
@@ -2945,8 +2969,8 @@
       "bestTime": "Дневное представление",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -2970,21 +2994,22 @@
           "text": "Костюмы и музыка отдельное удовольствие.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/circus.jpg"
     },
     {
       "id": "aura-embankment",
-      "name": "Набережная у метромоста и ТЦ «Аура»",
-      "shortName": "Набережная у «Ауры»",
-      "category": "viewpoint",
-      "type": "набережная",
+      "name": "Аура",
+      "shortName": "Аура",
+      "category": "food",
+      "type": "торговый центр",
       "themes": [
-        "архитектура",
-        "природа"
+        "еда",
+        "архитектура"
       ],
       "mood": [
-        "атмосферно",
-        "активно"
+        "поесть",
+        "атмосферно"
       ],
       "company": [
         "один",
@@ -2994,29 +3019,29 @@
       ],
       "budget": "free",
       "priceText": "бесплатно",
-      "duration": "upto1h",
-      "durationText": "30–60 минут",
+      "duration": "1to3h",
+      "durationText": "1–2 часа",
       "timeOfDay": [
-        "вечер",
-        "ночь"
+        "день",
+        "вечер"
       ],
-      "transport": "walk",
+      "transport": "both",
       "address": "ул. Военная, 5",
       "lat": 55.02865,
       "lng": 82.93675,
-      "hours": "круглосуточно",
+      "hours": "ежедневно 10:00–22:00",
       "rating": 4.6,
       "reviewsCount": 870,
       "uniqueness": 6,
       "popularity": 60,
-      "short": "Вечерняя набережная у метромоста с огнями и панорамой.",
-      "description": "Место, где город выглядит особенно эффектно: метромост, огни «Ауры» и отражения в Оби. Сюда приходят гулять, фотографировать и просто смотреть на воду. Лучше всего после заката, когда включается подсветка.",
-      "tips": "Для фото берите штатив или ставьте телефон на парапет. В ветер на набережной холодно.",
-      "bestTime": "После заката",
+      "short": "Большой торговый центр у метромоста: магазины, фудкорт и кино.",
+      "description": "«Аура» — один из главных торговых центров города с фудкортом, кинотеатром и большой парковкой. Удобно совместить шопинг с обедом, а с верхних этажей открываются виды на метромост и Обь.",
+      "tips": "На фудкорте проще найти место до 13:00 и после 20:00. Парковка бесплатная при покупке от определённой суммы — уточняйте на стойке.",
+      "bestTime": "День буднего дня",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -3076,8 +3101,8 @@
       "bestTime": "Утро",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -3143,8 +3168,8 @@
       "bestTime": "Дневное шоу",
       "cover": {
         "pattern": "waves",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -3168,7 +3193,8 @@
           "text": "Билеты стоит покупать заранее, в выходные всё занято.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/delphinia.jpg"
     },
     {
       "id": "lab-mouse",
@@ -3211,8 +3237,8 @@
       "bestTime": "День",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -3279,8 +3305,8 @@
       "bestTime": "Утро",
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "reviews": [
         {
@@ -3342,8 +3368,8 @@
       "bestTime": "Летнее утро",
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -3367,7 +3393,8 @@
           "text": "Летом здесь особенно хорошо, но и осенью красиво.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/ob-sea.jpg"
     },
     {
       "id": "narymsky-skver",
@@ -3411,8 +3438,8 @@
       "bestTime": "Утро буднего дня",
       "cover": {
         "pattern": "stripes",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "reviews": [
         {
@@ -3474,8 +3501,8 @@
       "bestTime": "Закат",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "reviews": [
         {
@@ -3499,7 +3526,8 @@
           "text": "Вид открывается шире, чем ожидаешь, особенно к вечеру.",
           "source": "Яндекс Карты"
         }
-      ]
+      ],
+      "image": "images/places/bugrinsky-bridge.jpg"
     }
   ],
   "collections": [
@@ -3519,8 +3547,8 @@
       "placesCount": 5,
       "cover": {
         "pattern": "arcs",
-        "from": "#930400",
-        "to": "#95baeb"
+        "from": "#684f48",
+        "to": "#d6e9ed"
       },
       "accent": "wine"
     },
@@ -3540,8 +3568,8 @@
       "placesCount": 5,
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "accent": "berry"
     },
@@ -3562,8 +3590,8 @@
       "placesCount": 6,
       "cover": {
         "pattern": "stripes",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "accent": "sky"
     },
@@ -3583,8 +3611,8 @@
       "placesCount": 5,
       "cover": {
         "pattern": "waves",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       },
       "accent": "sand"
     },
@@ -3605,8 +3633,8 @@
       "placesCount": 6,
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       },
       "accent": "night"
     },
@@ -3626,8 +3654,8 @@
       "placesCount": 5,
       "cover": {
         "pattern": "grid",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       },
       "accent": "teal"
     },
@@ -3648,8 +3676,8 @@
       "placesCount": 6,
       "cover": {
         "pattern": "arcs",
-        "from": "#e8c9a0",
-        "to": "#95baeb"
+        "from": "#e8cfa9",
+        "to": "#d6e9ed"
       },
       "accent": "sand"
     },
@@ -3670,8 +3698,8 @@
       "placesCount": 6,
       "cover": {
         "pattern": "blobs",
-        "from": "#2f3a56",
-        "to": "#930400"
+        "from": "#55606e",
+        "to": "#684f48"
       },
       "accent": "wine"
     }
@@ -3692,8 +3720,8 @@
       "description": "Классика центра: художественный музей, краеведческий, часовня и Оперный.",
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       }
     },
     {
@@ -3710,8 +3738,8 @@
       "description": "Три остановки для кофе и сладкого перерыва в центре.",
       "cover": {
         "pattern": "waves",
-        "from": "#e8c9a0",
-        "to": "#fff7e6"
+        "from": "#e8cfa9",
+        "to": "#f9e7c7"
       }
     },
     {
@@ -3729,8 +3757,8 @@
       "description": "Набережная, метромост и старый мост — маршрут вдоль Оби.",
       "cover": {
         "pattern": "arcs",
-        "from": "#95baeb",
-        "to": "#fff7e6"
+        "from": "#d6e9ed",
+        "to": "#f9e7c7"
       }
     },
     {
@@ -3748,8 +3776,8 @@
       "description": "Вечерний свет: театр, сквер, Красный проспект и набережная.",
       "cover": {
         "pattern": "stripes",
-        "from": "#930400",
-        "to": "#95baeb"
+        "from": "#684f48",
+        "to": "#d6e9ed"
       }
     },
     {
@@ -3769,8 +3797,8 @@
       "description": "Полный день в Академгородке: наука, лес, ботанический сад и Обское море.",
       "cover": {
         "pattern": "grid",
-        "from": "#95baeb",
-        "to": "#f2ead9"
+        "from": "#d6e9ed",
+        "to": "#f3eadb"
       }
     },
     {
@@ -3789,8 +3817,8 @@
       "description": "Левый берег: смотровая, мемориал, ужин, хоккей и мост.",
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#95baeb"
+        "from": "#55606e",
+        "to": "#d6e9ed"
       }
     }
   ],
@@ -3816,8 +3844,8 @@
       ],
       "cover": {
         "pattern": "blobs",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "difficulty": "средний"
     },
@@ -3837,8 +3865,8 @@
       ],
       "cover": {
         "pattern": "arcs",
-        "from": "#5c7f5a",
-        "to": "#f2ead9"
+        "from": "#7d948c",
+        "to": "#f3eadb"
       },
       "difficulty": "лёгкий"
     },
@@ -3859,8 +3887,8 @@
       ],
       "cover": {
         "pattern": "grid",
-        "from": "#930400",
-        "to": "#fff7e6"
+        "from": "#684f48",
+        "to": "#f9e7c7"
       },
       "difficulty": "средний"
     },
@@ -3881,8 +3909,8 @@
       ],
       "cover": {
         "pattern": "blobs",
-        "from": "#b06a8a",
-        "to": "#fff7e6"
+        "from": "#b99a94",
+        "to": "#f9e7c7"
       },
       "difficulty": "лёгкий"
     },
@@ -3903,8 +3931,8 @@
       ],
       "cover": {
         "pattern": "noise",
-        "from": "#2f3a56",
-        "to": "#930400"
+        "from": "#55606e",
+        "to": "#684f48"
       },
       "difficulty": "сложный"
     }

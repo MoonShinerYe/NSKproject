@@ -83,7 +83,7 @@
 | Данные | Единый JSON-сид (`frontend/src/data/seed.json`) + in-memory репозиторий |
 | PWA | Service worker + Web App Manifest (свой, без Workbox) |
 
-Палитра: `WINE #930400`, `MILK #fff7e6`, `HEAVENLY #95baeb`, графитовый `#241d1a`.
+Палитра: шоколад `#684f48`, крем `#f9e7c7`, мята `#d6e9ed`, серо-голубой `#ccd6d6`, тёмный `#3a2f2b`.
 Шрифты: Unbounded (заголовки), Golos Text (текст), системный fallback для офлайна.
 
 ---

@@ -15,16 +15,11 @@ export function Profile() {
     reviews,
     name,
     setName,
-    demoGeo,
-    setDemoGeo,
-    reset,
-    backend,
     notify,
   } = useStore()
 
   const [draftName, setDraftName] = useState(name)
   const [editing, setEditing] = useState(false)
-  const [confirmReset, setConfirmReset] = useState(false)
 
   const ids = useMemo(() => checkedInIds(checkins), [checkins])
   const favoritePlaces = useMemo(
@@ -223,39 +218,6 @@ export function Profile() {
           <div className="settings">
             <span className="aside-card__title">Настройки</span>
 
-            <label className="settings__row">
-              <span>
-                <span className="settings__label">Демо-режим геолокации</span>
-                <span className="settings__hint">
-                  Разрешает чек-ины без реальных координат — для показа на ноутбуке и тестов.
-                </span>
-              </span>
-              <span className="switch">
-                <input
-                  type="checkbox"
-                  checked={demoGeo}
-                  onChange={(event) => setDemoGeo(event.target.checked)}
-                />
-                <span className="switch__track" />
-              </span>
-            </label>
-
-            <div className="settings__row">
-              <span>
-                <span className="settings__label">Статус API</span>
-                <span className="settings__hint">
-                  {backend === 'online'
-                    ? 'Бэкенд подключён: чек-ины и отзывы уходят на сервер.'
-                    : backend === 'offline'
-                      ? 'Бэкенд недоступен — всё сохраняется в браузере.'
-                      : 'Проверяем соединение…'}
-                </span>
-              </span>
-              <span className={`badge ${backend === 'online' ? 'badge--success' : 'badge--ink'}`}>
-                {backend === 'online' ? 'online' : backend === 'offline' ? 'offline' : '…'}
-              </span>
-            </div>
-
             <div className="settings__row">
               <span>
                 <span className="settings__label">Радиус чек-ина</span>
@@ -275,40 +237,6 @@ export function Profile() {
                     : 'Пока нет отзывов — начните с любого места в каталоге.'}
                 </span>
               </span>
-            </div>
-
-            <div className="settings__row">
-              <span>
-                <span className="settings__label">Очистить данные</span>
-                <span className="settings__hint">
-                  Удалить избранное, чек-ины, отзывы и имя. Отменить нельзя.
-                </span>
-              </span>
-              {confirmReset ? (
-                <span className="row" style={{ gap: 6 }}>
-                  <button type="button" className="btn btn--ghost btn--sm" onClick={() => setConfirmReset(false)}>
-                    Нет
-                  </button>
-                  <button
-                    type="button"
-                    className="btn btn--wine btn--sm"
-                    onClick={() => {
-                      reset()
-                      setConfirmReset(false)
-                    }}
-                  >
-                    Удалить
-                  </button>
-                </span>
-              ) : (
-                <button
-                  type="button"
-                  className="btn btn--ghost btn--sm"
-                  onClick={() => setConfirmReset(true)}
-                >
-                  Очистить
-                </button>
-              )}
             </div>
           </div>
 

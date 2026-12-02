@@ -141,10 +141,10 @@ await step('челленджи видят чек-ин', async () => {
 })
 
 await step('бэкенд определяется как online', async () => {
-  await page.goto(`${BASE}/profil`, { waitUntil: 'networkidle' })
-  await page.waitForTimeout(800)
-  const text = await page.locator('.settings').innerText()
-  if (!text.includes('Бэкенд подключён')) throw new Error('статус API не online (запущен ли бэкенд?)')
+  await page.goto(`${BASE}/`, { waitUntil: 'networkidle' })
+  await page.waitForTimeout(1200)
+  const text = await page.locator('.footer__bottom').innerText()
+  if (!text.includes('API подключён')) throw new Error(`статус API не online (запущен ли бэкенд?): ${text}`)
 })
 
 await step('на консоли страниц нет JS-ошибок', async () => {

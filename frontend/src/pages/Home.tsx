@@ -146,11 +146,11 @@ export function Home() {
               </div>
               <div className="hero__stat">
                 <b>{stats.collections}</b>
-                <span>подборок под ситуацию</span>
+                <span>подборок</span>
               </div>
               <div className="hero__stat">
                 <b>{stats.routes}</b>
-                <span>маршрутов по городу</span>
+                <span>маршрутов</span>
               </div>
             </div>
           </div>

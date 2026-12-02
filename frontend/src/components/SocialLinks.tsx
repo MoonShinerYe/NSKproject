@@ -27,13 +27,11 @@ export function SocialLinks() {
             >
               <span
                 className={`social-btn__icon ${
-                  social.id === 'tg'
-                    ? 'social-btn__icon--tg'
-                    : social.id === 'ig'
-                      ? 'social-btn__icon--ig'
-                      : social.id === 'yt'
-                        ? 'social-btn__icon--yt'
-                        : ''
+                  social.id === 'vk'
+                    ? 'social-btn__icon--vk'
+                    : social.id === 'rutube'
+                      ? 'social-btn__icon--rutube'
+                      : 'social-btn__icon--tiktok'
                 }`}
               >
                 <Icon name={social.icon} size={17} />
