@@ -1,6 +1,6 @@
 /* Service worker «Вокруг НСК»: офлайн-кэш без установки отдельного приложения.
    Работает и в корне домена, и в подпапке (GitHub Pages: /NSKproject/). */
-const CACHE = 'vokrug-nsk-v2'
+const CACHE = 'vokrug-nsk-v3'
 const BASE = new URL('./', self.location.href).pathname
 const SHELL = [BASE, `${BASE}index.html`, `${BASE}manifest.webmanifest`, `${BASE}favicon.svg`]
 
